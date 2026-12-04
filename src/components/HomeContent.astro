@@ -8,6 +8,7 @@ import Brands from "./Brands.astro";
 import Reviews from "./Reviews.astro";
 import ImagePlaceholder from "./ImagePlaceholder.astro";
 import { localizedPath, useTranslations } from "../i18n/utils";
+import { getTreatment } from "../data/treatments";
 import { ui } from "../i18n/ui";
 
 interface Props {
@@ -68,41 +69,19 @@ const galleryImages = [
   },
 ];
 
-// Treatments without `image` render a placeholder; add `price: "45 €"` to show a price.
-const featuredTreatments = [
-  {
-    name: t("services.facial.1"),
-    category: t("services.facial.title"),
-    image: "/images/Limpieza-facial-profunda-resized.jpg",
-  },
-  {
-    name: t("services.spa.6"),
-    category: t("services.spa.title"),
-    image: "/images/7eb0dcf310238450490b27502631cb48-resized.jpg",
-  },
-  {
-    name: t("services.facial.6"),
-    category: t("services.facial.title"),
-    image: "/images/beauty-face-massage-56884-resized.jpg",
-  },
-  {
-    name: t("services.facial.7"),
-    category: t("services.facial.title"),
-    image: "/images/medicina-estetica-mujer-1024x492-resized.jpg",
-  },
-  {
-    name: t("services.body.7"),
-    category: t("services.body.title"),
-  },
-  {
-    name: t("services.body.2"),
-    category: t("services.body.title"),
-  },
-  {
-    name: t("services.spa.13"),
-    category: t("services.spa.title"),
-  },
+const featuredNames = [
+  "Pure Skin",
+  "Chocolate Bliss",
+  "Kobido Zen",
+  "Dermal Renewal",
+  "Light Legs",
+  "Lymph Flow",
+  "Candle Serenity",
 ];
+const featuredTreatments = featuredNames.map((name) => {
+  const treatment = getTreatment(lang, name);
+  return { ...treatment, category: t(`services.${treatment.category}.title`) };
+});
 
 const brands = [
   { name: "Ballancer", src: "/images/brands/ballancer.png", width: 174, height: 44 },

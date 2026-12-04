@@ -1,5 +1,4 @@
 ---
-import ImagePlaceholder from "./ImagePlaceholder.astro";
 import { categories, getTreatments } from "../data/treatments";
 import { localizedPath, useTranslations } from "../i18n/utils";
 import { ui } from "../i18n/ui";
@@ -14,13 +13,15 @@ const treatments = getTreatments(lang);
 
 const categoryLabel = {
   facial: t("services.facial.title"),
+  sculpt: t("services.sculpt.title"),
   body: t("services.body.title"),
-  spa: t("services.spa.title"),
+  wellness: t("services.wellness.title"),
 };
 const categorySummary = {
   facial: t("services.facial.summary"),
+  sculpt: t("services.sculpt.summary"),
   body: t("services.body.summary"),
-  spa: t("services.spa.summary"),
+  wellness: t("services.wellness.summary"),
 };
 
 const bookingUrl = (message: string) =>
@@ -84,23 +85,21 @@ const tabClass =
         treatments.map((treatment) => (
           <li class="group flex flex-col" data-category={treatment.category}>
             <div class="overflow-hidden aspect-square">
-              {treatment.image ? (
-                <img
-                  src={treatment.image}
-                  alt={treatment.name}
-                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  loading="lazy"
-                  decoding="async"
-                />
-              ) : (
-                <ImagePlaceholder label={t("placeholder.image")} class="w-full h-full" />
-              )}
+              <img
+                src={treatment.image}
+                alt={treatment.name}
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <p class="eyebrow text-[10px] mt-4">{categoryLabel[treatment.category]}</p>
             <h2 class="font-display text-lg md:text-xl text-brand-dark mt-1.5 leading-snug">{treatment.name}</h2>
+            <p class="font-display italic text-base text-brand-muted mt-1 leading-snug">{treatment.tagline}</p>
+            <p class="font-body text-sm text-brand-muted leading-relaxed mt-3">{treatment.description}</p>
             <div class="mt-auto pt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
               <span class="font-body text-sm text-brand-muted">
-                {treatment.price ?? t("featured.price_on_request")}
+                {treatment.price}
               </span>
               <a
                 href={bookingUrl(t("booking.whatsapp") + treatment.name)}

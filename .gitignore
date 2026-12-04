@@ -25,3 +25,5 @@ pnpm-debug.log*
 
 docs/superpowers
 .superpowers
+# Source menu (not served by the site)
+DERMA_Carta_Rituales_Belleza.pdf
