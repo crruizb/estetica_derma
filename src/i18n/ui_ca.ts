@@ -13,7 +13,7 @@ export const ui_ca = {
   "home.subtitle": "ESTÈTICA DERMA",
   "home.h1": "Centre d'estètica facial, corporal i SPA",
   "home.p1":
-    "A Estética Derma trobaràs tècniques de teràpia i benestar. Massatges corporals, tractaments facials, manicures, pedicures, depilacions, permanent de pestanyes, totes les nostres tècniques basades en estètica d'avantguarda.",
+    "A Estética Derma trobaràs tècniques de teràpia i benestar. Massatges corporals, tractaments facials, totes les nostres tècniques basades en estètica d'avantguarda.",
   "home.p2":
     "Realitzem tractaments reductors amb aparatologia de darrera tecnologia. Al nostre centre trobaràs una àmplia selecció de tractaments i productes de primera qualitat, sempre adaptats a tu.",
   "home.p3": "Vine a Derma, relaxa't i deixa't acaronar.",

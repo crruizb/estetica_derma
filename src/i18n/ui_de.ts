@@ -13,7 +13,7 @@ export const ui_de = {
   "home.subtitle": "DERMA-ÄSTHETIK",
   "home.h1": "Gesichts-, Körper- und SPA-Ästhetikzentrum",
   "home.p1":
-    "Bei Estética Derma finden Sie Therapie- und Wohlfühltechniken. Körpermassagen, Gesichtsbehandlungen, Maniküre, Pediküre, Wachsen, Wimpernwelle, alle unsere Techniken basieren auf modernster Ästhetik.",
+    "Bei Estética Derma finden Sie Therapie- und Wohlfühltechniken. Körpermassagen, Gesichtsbehandlungen, alle unsere Techniken basieren auf modernster Ästhetik.",
   "home.p2":
     "Wir führen reduzierende Behandlungen mit modernsten Geräten durch. In unserem Zentrum finden Sie eine große Auswahl an Behandlungen und Produkten von höchster Qualität, immer angepasst an Sie.",
   "home.p3":

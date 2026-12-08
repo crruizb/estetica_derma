@@ -13,7 +13,7 @@ export const ui_fr = {
   "home.subtitle": "DERMA ESTHÉTIQUE",
   "home.h1": "Centre d'esthétique visage, corps et SPA",
   "home.p1":
-    "Chez Estética Derma, vous trouverez des techniques de thérapie et de bien-être. Massages du corps, soins du visage, manucures, pédicures, épilations, permanentes de cils, toutes nos techniques basées sur une esthétique de pointe.",
+    "Chez Estética Derma, vous trouverez des techniques de thérapie et de bien-être. Massages du corps, soins du visage, toutes nos techniques basées sur une esthétique de pointe.",
   "home.p2":
     "Nous effectuons des traitements réducteurs avec des équipements de pointe. Dans notre centre, vous trouverez une large sélection de soins et de produits de qualité supérieure, toujours adaptés à vous.",
   "home.p3": "Venez chez Derma, détendez-vous et laissez-vous dorloter.",

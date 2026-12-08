@@ -2,7 +2,6 @@
 import { CarouselWrapper } from "./ui/CarouselWrapper";
 import TitlePage from "./TitlePage.astro";
 import MapWrapper from "./MapWrapper.astro";
-import Gallery from "./Gallery.astro";
 import FeaturedTreatments from "./FeaturedTreatments.astro";
 import Brands from "./Brands.astro";
 import Reviews from "./Reviews.astro";
@@ -38,33 +37,6 @@ const heroImages = [
     alt: t("images.hero.chocolate"),
     width: 3500,
     height: 2102,
-  },
-];
-
-const galleryImages = [
-  {
-    path: "/images/Limpieza-facial-profunda-resized.jpg",
-    alt: t("images.gallery.facial"),
-    width: 1024,
-    height: 492,
-  },
-  {
-    path: "/images/beauty-face-massage-56884-resized.jpg",
-    alt: t("images.gallery.massage"),
-    width: 1024,
-    height: 492,
-  },
-  {
-    path: "/images/7eb0dcf310238450490b27502631cb48-resized.jpg",
-    alt: t("images.gallery.chocolate"),
-    width: 1024,
-    height: 492,
-  },
-  {
-    path: "/images/medicina-estetica-mujer-1024x492-resized.jpg",
-    alt: t("images.gallery.treatment"),
-    width: 1024,
-    height: 492,
   },
 ];
 
@@ -214,15 +186,6 @@ const brands = [
           {t("gift.cta")}
         </a>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="galeria" class="py-20 md:py-28 lg:py-32 bg-warm-white">
-  <div class="mx-auto max-w-7xl px-6 lg:px-10">
-    <TitlePage eyebrow={t("gallery.subtitle")} title={t("gallery.title")} />
-    <div class="mt-12 lg:mt-16">
-      <Gallery images={galleryImages} />
     </div>
   </div>
 </section>

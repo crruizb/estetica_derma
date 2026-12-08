@@ -13,7 +13,7 @@ export const ui_en = {
   "home.subtitle": "DERMA AESTHETICS",
   "home.h1": "Facial, body and SPA aesthetic center",
   "home.p1":
-    "At Estética Derma you will find therapy and well-being techniques. Body massages, facial treatments, manicures, pedicures, waxing, eyelash perming, all our techniques based on cutting-edge aesthetics.",
+    "At Estética Derma you will find therapy and well-being techniques. Body massages, facial treatments, all our techniques based on cutting-edge aesthetics.",
   "home.p2":
     "We perform reducing treatments with state-of-the-art equipment. In our center you will find a wide selection of top quality treatments and products, always adapted to you.",
   "home.p3": "Come to Derma, relax and let yourself be pampered.",

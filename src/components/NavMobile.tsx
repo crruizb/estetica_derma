@@ -63,7 +63,7 @@ export default function NavMobile({ routes, homeHref, ctaLabel, ctaHref, address
         <div className="grid grid-cols-[1fr_auto_1fr] items-center h-20">
           <span />
           <a href={homeHref} onClick={close} aria-label="Derma">
-            <img src="/images/Derma_logo.svg" alt="Derma" className="h-9 w-auto block" />
+            <img src="/images/derma_logo.png" alt="Derma" className="h-9 w-auto block" />
           </a>
           <div className="flex justify-end">
             <button

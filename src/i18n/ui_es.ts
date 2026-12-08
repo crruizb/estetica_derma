@@ -13,9 +13,9 @@ export const ui_es = {
   "home.subtitle": "ESTÉTICA DERMA",
   "home.h1": "Centro de estética facial, corporal y SPA",
   "home.p1":
-    "En Estética Derma encontrarás técnicas de terapia y bienestar. Masajes corporales, tratamientos faciales, manicuras, pedicuras, depilaciones, permanente de pestañas, todas nuestras técnicas basadas en estética de vanguardia.",
+    "En Estética Derma encontrarás técnicas de terapia y bienestar. Masajes corporales, tratamientos faciales, todas nuestras técnicas basadas en estética de vanguardia.",
   "home.p2":
-    "Realizamos tratamientos reductores con aparatologia de última tecnología. En nuestro centro encontrarás una amplia selección de tratamientos y productos de primera calidad, siempre adaptados a ti.",
+    "Realizamos tratamientos reductores con aparatología de última tecnología. En nuestro centro encontrarás una amplia selección de tratamientos y productos de primera calidad, siempre adaptados a ti.",
   "home.p3": "Ven a Derma, relájate y déjate mimar.",
   "home.cta": "Reserva tu cita",
   "services.section.subtitle": "Tratamientos a tu medida",
