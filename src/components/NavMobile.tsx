@@ -131,7 +131,7 @@ export default function NavMobile({ routes, homeHref, ctaLabel, ctaHref, address
           </div>
           <div className="flex items-center gap-4 text-brand-dark shrink-0" aria-label={followLabel}>
             <a
-              href="https://www.instagram.com/centro_de_estetica_derma"
+              href="https://www.instagram.com/derma_estetica_avanzada"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
