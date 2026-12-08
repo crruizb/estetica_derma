@@ -96,6 +96,7 @@ export const ui_es = {
   "gift.title": "Regala una experiencia",
   "gift.cta": "Pedir bono por WhatsApp",
   "gift.whatsapp": "Hola, me gustaría información sobre los bonos regalo.",
+  "gift.image.alt": "Cepillo de masaje, sales de baño, orquídea y velas con una etiqueta de regalo",
   "booking.whatsapp": "Hola, me gustaría reservar una cita para: ",
   "ubication.heading": "Ven a visitarnos",
   "footer.follow": "Síguenos",

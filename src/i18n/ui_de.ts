@@ -97,6 +97,7 @@ export const ui_de = {
   "gift.title": "Schenken Sie ein Erlebnis",
   "gift.cta": "Gutschein per WhatsApp bestellen",
   "gift.whatsapp": "Hallo, ich hätte gerne Informationen zu Geschenkgutscheinen.",
+  "gift.image.alt": "Massagebürste, Badesalz, Orchidee und Kerzen mit einem Geschenkanhänger",
   "booking.whatsapp": "Hallo, ich möchte einen Termin buchen für: ",
   "ubication.heading": "Besuchen Sie uns",
   "footer.follow": "Folgen Sie uns",

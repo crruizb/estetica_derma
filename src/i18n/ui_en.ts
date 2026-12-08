@@ -96,6 +96,7 @@ export const ui_en = {
   "gift.title": "Give an experience",
   "gift.cta": "Order a voucher via WhatsApp",
   "gift.whatsapp": "Hello, I would like information about gift vouchers.",
+  "gift.image.alt": "Massage brush, bath salts, orchid and candles with a gift tag",
   "booking.whatsapp": "Hello, I would like to book an appointment for: ",
   "ubication.heading": "Come and visit us",
   "footer.follow": "Follow us",

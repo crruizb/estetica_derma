@@ -96,6 +96,7 @@ export const ui_ca = {
   "gift.title": "Regala una experiència",
   "gift.cta": "Demanar val per WhatsApp",
   "gift.whatsapp": "Hola, m'agradaria informació sobre els vals de regal.",
+  "gift.image.alt": "Raspall de massatge, sals de bany, orquídia i espelmes amb una etiqueta de regal",
   "booking.whatsapp": "Hola, m'agradaria reservar una cita per a: ",
   "ubication.heading": "Vine a visitar-nos",
   "footer.follow": "Segueix-nos",

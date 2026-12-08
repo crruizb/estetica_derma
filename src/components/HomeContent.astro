@@ -6,7 +6,6 @@ import Gallery from "./Gallery.astro";
 import FeaturedTreatments from "./FeaturedTreatments.astro";
 import Brands from "./Brands.astro";
 import Reviews from "./Reviews.astro";
-import ImagePlaceholder from "./ImagePlaceholder.astro";
 import { localizedPath, useTranslations } from "../i18n/utils";
 import { getTreatment } from "../data/treatments";
 import { ui } from "../i18n/ui";
@@ -191,7 +190,15 @@ const brands = [
 
 <section id="regalo" class="bg-brand-dark">
   <div class="grid grid-cols-1 lg:grid-cols-2">
-    <ImagePlaceholder label={t("placeholder.image")} class="aspect-[4/3] lg:aspect-auto lg:min-h-[560px]" />
+    <img
+      src="/images/gift.webp"
+      alt={t("gift.image.alt")}
+      width="1024"
+      height="683"
+      class="w-full h-full aspect-[4/3] lg:aspect-auto lg:min-h-[560px] object-cover"
+      loading="lazy"
+      decoding="async"
+    />
     <div class="px-6 py-20 md:px-16 lg:px-20 lg:py-28 flex flex-col justify-center max-w-2xl">
       <TitlePage eyebrow={t("gift.eyebrow")} title={t("gift.title")} align="left" light />
       <p class="font-body text-base md:text-lg text-warm-white/75 leading-relaxed mt-8">
